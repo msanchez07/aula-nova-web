@@ -201,7 +201,7 @@
         <h1>Guía de uso</h1>
         <p>La misma guía que encontrarás dentro de la aplicación, con capturas reales de cada pantalla.</p>
         <div class="hero__meta">
-          <span>Versión 1.1.12</span>
+          <span>Versión 1.2.0</span>
           <span>Manuel Sánchez Gomis · Profesor de Ciclos Formativos de Informática</span>
           <a href="mailto:me.sanchezgomis@edu.gva.es">me.sanchezgomis@edu.gva.es</a>
           <a href="https://github.com/msanchez07/aula-nova-web" target="_blank" rel="noreferrer">
@@ -264,89 +264,134 @@
 
     <nav class="indice" aria-label="Índice de la guía">
       
-        <a class="indice__enlace" href="#calendario-curso">
+        <a class="indice__enlace" href="#novedades">
           <span class="indice__numero">01</span>
+          <span>Novedades de la versión</span>
+        </a>
+        <a class="indice__enlace" href="#calendario-curso">
+          <span class="indice__numero">02</span>
           <span>Calendario del curso</span>
         </a>
         <a class="indice__enlace" href="#configuracion">
-          <span class="indice__numero">02</span>
+          <span class="indice__numero">03</span>
           <span>Configuración general</span>
         </a>
         <a class="indice__enlace" href="#dashboard">
-          <span class="indice__numero">03</span>
+          <span class="indice__numero">04</span>
           <span>Dashboard del grupo</span>
         </a>
         <a class="indice__enlace" href="#horario">
-          <span class="indice__numero">04</span>
+          <span class="indice__numero">05</span>
           <span>Horario semanal</span>
         </a>
         <a class="indice__enlace" href="#programacion">
-          <span class="indice__numero">05</span>
+          <span class="indice__numero">06</span>
           <span>Programación de aula</span>
         </a>
         <a class="indice__enlace" href="#programacion-didactica">
-          <span class="indice__numero">06</span>
+          <span class="indice__numero">07</span>
           <span>Programación didáctica</span>
         </a>
         <a class="indice__enlace" href="#criterios">
-          <span class="indice__numero">07</span>
+          <span class="indice__numero">08</span>
           <span>Criterios de calificación</span>
         </a>
         <a class="indice__enlace" href="#criterios-trimestres">
-          <span class="indice__numero">08</span>
+          <span class="indice__numero">09</span>
           <span>Pesos propios por trimestre</span>
         </a>
         <a class="indice__enlace" href="#calificaciones">
-          <span class="indice__numero">09</span>
+          <span class="indice__numero">10</span>
           <span>Calificaciones y convocatorias</span>
         </a>
         <a class="indice__enlace" href="#entregas">
-          <span class="indice__numero">10</span>
-          <span>Entregas y evidencias</span>
+          <span class="indice__numero">11</span>
+          <span>Entregas</span>
         </a>
         <a class="indice__enlace" href="#alumnado">
-          <span class="indice__numero">11</span>
+          <span class="indice__numero">12</span>
           <span>Alumnado</span>
         </a>
         <a class="indice__enlace" href="#tutoria">
-          <span class="indice__numero">12</span>
+          <span class="indice__numero">13</span>
           <span>Tutoría</span>
         </a>
         <a class="indice__enlace" href="#faltas">
-          <span class="indice__numero">13</span>
+          <span class="indice__numero">14</span>
           <span>Control de faltas</span>
         </a>
         <a class="indice__enlace" href="#informes">
-          <span class="indice__numero">14</span>
+          <span class="indice__numero">15</span>
           <span>Informes</span>
         </a>
         <a class="indice__enlace" href="#grupos">
-          <span class="indice__numero">15</span>
+          <span class="indice__numero">16</span>
           <span>Grupos y cursos</span>
         </a>
         <a class="indice__enlace" href="#plantillas">
-          <span class="indice__numero">16</span>
+          <span class="indice__numero">17</span>
           <span>Plantillas de criterios</span>
         </a>
         <a class="indice__enlace" href="#backups">
-          <span class="indice__numero">17</span>
+          <span class="indice__numero">18</span>
           <span>Copias de seguridad</span>
         </a>
         <a class="indice__enlace" href="#normativa">
-          <span class="indice__numero">18</span>
+          <span class="indice__numero">19</span>
           <span>Normativa FP</span>
         </a>
         <a class="indice__enlace" href="#global">
-          <span class="indice__numero">19</span>
+          <span class="indice__numero">20</span>
           <span>Opciones globales</span>
         </a>
     </nav>
 
     <main class="contenedor">
       
-      <section class="seccion" id="calendario-curso">
+      <section class="seccion" id="novedades">
         <div class="seccion__cabecera">
           <span class="seccion__numero">01</span>
+          <div>
+            <h2>Novedades de la versión</h2>
+            <p class="seccion__resumen">Resumen de los cambios de interfaz y de cálculo incluidos en esta versión.</p>
+          </div>
+        </div>
+        <a class="captura" href="guia/dashboard.png?v=1.0.0" target="_blank" rel="noreferrer">
+          <img src="guia/dashboard.png?v=1.0.0" alt="Captura de Novedades de la versión" loading="lazy" />
+          <span class="captura__pie">Captura real de Novedades de la versión · clic para ampliar</span>
+        </a>
+        <div class="seccion__texto">
+          <p>Esta versión se centra en hacer la aplicación más directa: menos adornos, tablas donde hay muchos datos y paneles laterales para el detalle. También se han corregido reglas de cálculo para que un alumno no pase a convocatoria si todavía tiene evaluaciones o RA sin nota.</p><p>La interfaz deja de usar etiquetas en forma de píldora y rótulos pequeños en mayúsculas. Los estados siguen distinguiéndose por color, pero como texto: Apto, No apto, A convocatoria, Sin evaluar, Bloqueada.</p>
+        </div>
+        <div class="puntos"><article class="punto">
+              <h3>Programación de aula</h3>
+              <p>Abre en el mes actual en vista de Tabla, con una fila por día lectivo. Las unidades se asignan solas según sus fechas, los festivos y no lectivos no aparecen, y las filas se marcan en rojo si están vacías y en verde si tienen contenido. Todo se guarda con una sola acción.</p>
+            </article><article class="punto">
+              <h3>Calificaciones</h3>
+              <p>Nuevo libro de notas con vista de Tabla o Tarjetas, y la última vista elegida se recuerda. Al abrir un alumno aparece un panel con pestañas Entregas y RA, resumen del módulo, del trimestre o de la unidad, y los RA recalculados para el periodo abierto.</p>
+            </article><article class="punto">
+              <h3>Sin evaluar</h3>
+              <p>Un alumno solo pasa a «A convocatoria» cuando todas las evaluaciones o RA aplicables tienen nota. Si falta alguna, aparece como «Sin evaluar» y no cuenta como suspenso.</p>
+            </article><article class="punto">
+              <h3>Entregas</h3>
+              <p>Listado plano con una fila por entrega y columnas de fecha, aprobados y nota media. Las pestañas filtran por evaluación. La exportación empaqueta la tarea completa (enunciado, problema, restricciones, rúbrica y adjuntos) por entrega, unidad, evaluación o curso.</p>
+            </article><article class="punto">
+              <h3>Sin evidencias</h3>
+              <p>Se elimina el módulo de evidencias: la evidencia es la propia tarea con su enunciado, sus restricciones, su rúbrica y sus archivos. Los documentos se adjuntan en la ficha de la entrega.</p>
+            </article><article class="punto">
+              <h3>Alumnado</h3>
+              <p>Buscador y filtro dentro de la tarjeta, resumen de activos e inactivos en la cabecera y una sola acción de consulta: Ver ficha del alumno, que abre el panel de calificaciones sin cambiar de sección. Editar alumno abre una ventana modal.</p>
+            </article><article class="punto">
+              <h3>Horario</h3>
+              <p>Se muestra la jornada completa, de 08:00 a 21:05, con los recreos. Las sesiones son celdas planas en azul suave, no botones, y cada día indica cuántas sesiones tiene.</p>
+            </article><article class="punto">
+              <h3>Interfaz más limpia</h3>
+              <p>Se eliminan subtítulos de página, rótulos en mayúsculas y píldoras informativas. La información secundaria pasa a texto y los estados se leen por color.</p>
+            </article></div>
+      </section>
+      <section class="seccion" id="calendario-curso">
+        <div class="seccion__cabecera">
+          <span class="seccion__numero">02</span>
           <div>
             <h2>Calendario del curso</h2>
             <p class="seccion__resumen">Punto de entrada de la aplicación: un calendario con todos los módulos del curso.</p>
@@ -396,7 +441,7 @@
       </section>
       <section class="seccion" id="configuracion">
         <div class="seccion__cabecera">
-          <span class="seccion__numero">02</span>
+          <span class="seccion__numero">03</span>
           <div>
             <h2>Configuración general</h2>
             <p class="seccion__resumen">Datos del profesorado, del centro educativo y logo PNG de la aplicación.</p>
@@ -425,7 +470,7 @@
       </section>
       <section class="seccion" id="dashboard">
         <div class="seccion__cabecera">
-          <span class="seccion__numero">03</span>
+          <span class="seccion__numero">04</span>
           <div>
             <h2>Dashboard del grupo</h2>
             <p class="seccion__resumen">El dashboard reúne la información importante del grupo y la barra superior permite saltar a cualquier sección.</p>
@@ -460,7 +505,7 @@
       </section>
       <section class="seccion" id="horario">
         <div class="seccion__cabecera">
-          <span class="seccion__numero">04</span>
+          <span class="seccion__numero">05</span>
           <div>
             <h2>Horario semanal</h2>
             <p class="seccion__resumen">Consulta la distribución semanal de sesiones, recreos y tutorías del grupo.</p>
@@ -471,7 +516,7 @@
           <span class="captura__pie">Captura real de Horario semanal · clic para ampliar</span>
         </a>
         <div class="seccion__texto">
-          <p>La vista de horario muestra la semana completa del grupo en bloques de 55 minutos. La columna del día actual aparece resaltada y los recreos se dibujan como franjas separadas entre mañana y tarde.</p><p>En presencial se ven las sesiones del módulo. En semipresencial también aparecen las tutorías colectivas e individuales, con colores distintos. El botón Editar en el grupo abre el formulario del grupo para cambiar los bloques.</p>
+          <p>La vista de horario muestra la jornada completa del grupo en bloques de 55 minutos, de 08:00 a 21:05, con los recreos entre mañana y tarde. Cada día indica cuántas sesiones tiene y la columna del día actual aparece resaltada con un tinte suave.</p><p>En presencial se ven las sesiones del módulo. En semipresencial también aparecen las tutorías colectivas e individuales, con colores distintos. Las celdas con clase se marcan en azul suave, sin botones; el pie indica la jornada completa y el número de franjas. El enlace Editar en el grupo abre el formulario del grupo para cambiar los bloques.</p>
         </div>
         <div class="puntos"><article class="punto">
               <h3>Bloques de 55 minutos</h3>
@@ -492,10 +537,10 @@
       </section>
       <section class="seccion" id="programacion">
         <div class="seccion__cabecera">
-          <span class="seccion__numero">05</span>
+          <span class="seccion__numero">06</span>
           <div>
             <h2>Programación de aula</h2>
-            <p class="seccion__resumen">Registra el trabajo diario del grupo: sesiones, contenidos, desviaciones y observaciones.</p>
+            <p class="seccion__resumen">Planifica el mes y registra el trabajo diario del grupo: sesiones, contenidos, desviaciones y observaciones.</p>
           </div>
         </div>
         <a class="captura" href="guia/programacion.png?v=1.0.0" target="_blank" rel="noreferrer">
@@ -503,28 +548,28 @@
           <span class="captura__pie">Captura real de Programación de aula · clic para ampliar</span>
         </a>
         <div class="seccion__texto">
-          <p>Programación de aula sirve para anotar qué se trabaja cada día. Puedes crear sesiones con fecha y hora, añadir varias sesiones al mismo día y dejar constancia de contenidos, desviaciones y observaciones. Las vistas de Tarjetas y Tabla permiten pasar de una lectura cómoda a una edición rápida.</p><p>La pestaña Calendario muestra las sesiones en formato mensual. El calendario escolar se gestiona de forma centralizada en Calendario del curso. Desde Acciones puedes cargar un ejemplo, importar días o descargar el esquema; Exportar PDF genera el informe completo.</p>
+          <p>Programación de aula abre en el mes actual en vista de Tabla, la forma más rápida de rellenar varios días seguidos: una fila por día, todos los campos a la vista y una sola acción para guardar el conjunto. Calendario muestra la misma información distribuida por meses.</p><p>Las pestañas superiores separan Sesiones y Unidades. Dentro de Sesiones puedes cambiar entre Tabla y Calendario y moverte con las flechas de mes. El calendario escolar se gestiona en Calendario del curso. En «Más» están Importar, Cargar ejemplo y Descargar esquema; Exportar PDF genera el informe completo.</p>
         </div>
         <div class="puntos"><article class="punto">
               <h3>Crear y editar sesiones</h3>
-              <p>Cada sesión tiene fecha, hora, contenido, desviación y observaciones. Puedes añadir varias sesiones al mismo día y editar la fila directamente en la vista de Tabla.</p>
+              <p>Escribe directamente en la fila del día. Puedes rellenar varios días seguidos y guardarlos todos con una sola acción. Las filas vacías se marcan en rojo suave y las que ya tienen contenido en verde suave. La unidad se asigna automáticamente según las fechas configuradas en Unidades; los festivos y días no lectivos no aparecen en la tabla.</p>
             </article><article class="punto">
               <h3>Elegir la vista de trabajo</h3>
-              <p>Tarjetas es cómoda para leer y revisar; Tabla permite editar muchas filas seguidas; Calendario muestra la distribución mensual de las sesiones.</p>
+              <p>Tabla es la más práctica para rellenar muchos días seguidos; Calendario muestra la distribución mensual de las sesiones.</p>
             </article><article class="punto">
               <h3>Unidades</h3>
-              <p>La pestaña Unidades organiza las unidades de programación y sus sesiones. Los festivos, no lectivos y vacaciones se gestionan en Calendario del curso.</p>
+              <p>La pestaña Unidades organiza las unidades de programación y sus sesiones, separada de la tabla mensual. Si una unidad tiene fecha de inicio y fin, se asigna sola en las filas de la tabla. Los festivos, no lectivos y vacaciones se gestionan en Calendario del curso.</p>
             </article><article class="punto">
               <h3>Importar y exportar</h3>
-              <p>Desde Acciones puedes cargar un ejemplo, importar días desde JSON/CSV o descargar el esquema. Exportar PDF genera el documento completo con fechas, horario y tutorías.</p>
+              <p>Desde «Más» puedes cargar un ejemplo, importar días desde JSON/CSV o descargar el esquema. Exportar PDF genera el documento completo con fechas, horario y tutorías.</p>
             </article><article class="punto">
               <h3>Ver cambios pendientes</h3>
-              <p>La barra superior indica si hay cambios sin guardar. Si cambias de pestaña o sales de la pantalla, revisa primero que la programación esté guardada.</p>
+              <p>La barra inferior aparece cuando hay cambios sin guardar. Puedes rellenar varios días y guardarlos todos de una vez. Si cambias de pestaña o sales de la pantalla, revisa primero que la programación esté guardada.</p>
             </article></div>
       </section>
       <section class="seccion" id="programacion-didactica">
         <div class="seccion__cabecera">
-          <span class="seccion__numero">06</span>
+          <span class="seccion__numero">07</span>
           <div>
             <h2>Programación didáctica</h2>
             <p class="seccion__resumen">Organiza unidades, fechas, criterios, RA/CE y la presentación del módulo.</p>
@@ -562,7 +607,7 @@
       </section>
       <section class="seccion" id="criterios">
         <div class="seccion__cabecera">
-          <span class="seccion__numero">07</span>
+          <span class="seccion__numero">08</span>
           <div>
             <h2>Criterios de calificación</h2>
             <p class="seccion__resumen">Define cómo se calcula la nota: categorías, evaluaciones, RA, mínimos y pesos por trimestre.</p>
@@ -597,7 +642,7 @@
       </section>
       <section class="seccion" id="criterios-trimestres">
         <div class="seccion__cabecera">
-          <span class="seccion__numero">08</span>
+          <span class="seccion__numero">09</span>
           <div>
             <h2>Pesos propios por trimestre</h2>
             <p class="seccion__resumen">Un trimestre puede usar los pesos generales o un cálculo propio, sin afectar a los demás.</p>
@@ -632,10 +677,10 @@
       </section>
       <section class="seccion" id="calificaciones">
         <div class="seccion__cabecera">
-          <span class="seccion__numero">09</span>
+          <span class="seccion__numero">10</span>
           <div>
             <h2>Calificaciones y convocatorias</h2>
-            <p class="seccion__resumen">Consulta la nota de cada trimestre, la nota final, los RA y las convocatorias ordinaria y extraordinaria.</p>
+            <p class="seccion__resumen">Consulta las notas de entregas y RA, la nota final y las convocatorias ordinaria y extraordinaria.</p>
           </div>
         </div>
         <a class="captura" href="guia/calificaciones.png?v=1.0.0" target="_blank" rel="noreferrer">
@@ -643,52 +688,55 @@
           <span class="captura__pie">Captura real de Calificaciones y convocatorias · clic para ampliar</span>
         </a>
         <div class="seccion__texto">
-          <p>Calificaciones es una vista de consulta: la nota final no se escribe a mano, se calcula a partir de las entregas, las categorías, los trimestres y los RA. La lista de la izquierda permite buscar alumnado y ver su nota final; a la derecha se muestra el detalle del alumno seleccionado.</p><p>Las pestañas superiores permiten entrar en cada trimestre, en Ordinaria, en Extraordinaria y en la nota final. En la pestaña final se muestra la fórmula de RA, los RA superados y pendientes y el acceso al informe. Las convocatorias agrupan bloques de examen y se crean automáticamente al abrirlas; el bloque Examen global, si se marca, vale el 100 % de esa convocatoria.</p>
+          <p>Calificaciones es una vista de consulta: la nota final no se escribe a mano, se calcula a partir de las entregas, las categorías, los trimestres y los RA. El libro de notas muestra todo el grupo en tabla o en tarjetas; puedes buscar, filtrar por estado y pulsar un alumno para abrir su detalle.</p><p>Al pulsar un alumno se abre el detalle completo, con todas las evaluaciones y todos los RA. Al pulsar una evaluación concreta, el detalle se abre directamente en ese periodo. El detalle tiene dos pestañas: Entregas y Resultados de aprendizaje. En Entregas ves el resumen del módulo, del trimestre, de la unidad o de la evaluación elegida. En RA ves los resultados de aprendizaje con entregas en ese periodo, recalculados con sus notas, y «No evaluado» cuando no hay ninguna. Un alumno solo pasa a «A convocatoria» cuando todas las evaluaciones o RA aplicables tienen nota; si falta alguna, aparece como «Sin evaluar». La nota final y las acciones de informe están en la cabecera del alumno, y el botón Convocatorias abre Ordinaria y Extraordinaria.</p>
         </div>
         <div class="puntos"><article class="punto">
-              <h3>Lista de alumnado</h3>
-              <p>La columna izquierda permite buscar por nombre o DNI y muestra la nota final, el estado y los RA pendientes. Al seleccionar un alumno se carga su detalle completo.</p>
+              <h3>Libro de notas</h3>
+              <p>La vista por defecto es Tabla: una fila por alumno, sus notas y la nota final. Puedes cambiar a Tarjetas y la app recordará la última vista para la próxima vez. Además puedes buscar, filtrar por estado y pulsar un alumno o una evaluación para abrir el detalle.</p>
             </article><article class="punto">
-              <h3>Nota de cada trimestre</h3>
-              <p>Cada pestaña de trimestre muestra las categorías, sus pesos efectivos, las entregas y la nota resultante. Si el trimestre tiene un cálculo propio, aparece el indicador correspondiente.</p>
+              <h3>Pestaña Entregas</h3>
+              <p>Elige la evaluación o la unidad en el selector del detalle y consulta sus categorías, pesos, entregas y notas. En la tabla general las unidades aparecen al filtrar por un trimestre. Si el trimestre tiene un cálculo propio, aparece el indicador correspondiente.</p>
             </article><article class="punto">
-              <h3>Nota final por RA</h3>
-              <p>La pestaña Final muestra la nota final, la fórmula de pesos de RA y el estado de cada resultado de aprendizaje. La nota final no se edita aquí.</p>
+              <h3>Pestaña RA</h3>
+              <p>Muestra los resultados de aprendizaje del periodo abierto: todo el módulo al abrir la tarjeta, o solo el trimestre, la unidad o la evaluación al pulsar en ellos. La nota de cada RA se recalcula con las entregas de ese periodo. Los RA sin ninguna nota aparecen como «No evaluado».</p>
             </article><article class="punto">
               <h3>Convocatorias</h3>
-              <p>Ordinaria y Extraordinaria se crean automáticamente y agrupan los bloques que debe realizar cada alumno. Puedes ajustar los bloques, asignar notas y consultar la nota de la convocatoria.</p>
+              <p>El botón Convocatorias abre Ordinaria y Extraordinaria. Agrupan los bloques que debe realizar cada alumno; puedes ajustar los bloques, asignar notas y consultar la nota de la convocatoria.</p>
             </article><article class="punto">
               <h3>Examen global</h3>
               <p>Si un alumno tiene marcado el bloque Examen global, su nota sustituye al resto de bloques de esa convocatoria y pasa a valer el 100 %. No se suman los demás bloques.</p>
             </article><article class="punto">
               <h3>Informe del alumno</h3>
-              <p>Desde la pestaña Final puedes generar el informe PDF del alumno o abrir su informe completo en la sección Informes.</p>
+              <p>Desde la cabecera del alumno puedes generar el informe PDF o abrir su informe completo en la sección Informes.</p>
             </article></div>
       </section>
       <section class="seccion" id="entregas">
         <div class="seccion__cabecera">
-          <span class="seccion__numero">10</span>
+          <span class="seccion__numero">11</span>
           <div>
-            <h2>Entregas y evidencias</h2>
+            <h2>Entregas</h2>
             <p class="seccion__resumen">Cada entrega se asocia a una unidad, una evaluación, una categoría y sus RA/CE.</p>
           </div>
         </div>
         <a class="captura" href="guia/entregas.png?v=1.0.0" target="_blank" rel="noreferrer">
-          <img src="guia/entregas.png?v=1.0.0" alt="Captura de Entregas y evidencias" loading="lazy" />
-          <span class="captura__pie">Captura real de Entregas y evidencias · clic para ampliar</span>
+          <img src="guia/entregas.png?v=1.0.0" alt="Captura de Entregas" loading="lazy" />
+          <span class="captura__pie">Captura real de Entregas · clic para ampliar</span>
         </a>
         <div class="seccion__texto">
-          <p>Las entregas son las tareas evaluables del grupo. Cada una debe pertenecer a una unidad, una evaluación y una categoría, y puede mapearse a uno o varios RA/CE. La ficha de la entrega contiene el enunciado, la descripción del problema y las restricciones.</p><p>Al abrir una entrega se muestra primero la pestaña Ficha y después Notas. La ficha HTML se puede copiar para Aules, descargar o imprimir. También puedes añadir rúbrica, evidencias y bloquear la entrega para que no admita cambios. La exportación genera PDF, ZIP o un ZIP con PDF y archivos según el contenido.</p>
+          <p>Las entregas son las tareas evaluables del grupo. Cada una debe pertenecer a una unidad, una evaluación y una categoría, y puede mapearse a uno o varios RA/CE. La ficha de la entrega contiene el enunciado, la descripción del problema y las restricciones.</p><p>La pantalla agrupa todo en un único panel: buscador, filtro por estado, pestañas por evaluación y el listado. Cada fila muestra el tipo de entrega, su evaluación y su unidad, la fecha límite con aviso de vencimiento y el progreso de registros. Al abrir una entrega se muestra primero la pestaña Ficha y después Notas. La ficha HTML se puede copiar para Aules, descargar o imprimir. También puedes añadir rúbrica y bloquear la entrega para que no admita cambios. La exportación empaqueta la tarea completa —enunciado, problema, restricciones, rúbrica y documentos adjuntos— y puede hacerse por entrega, por unidad, por evaluación o por curso.</p>
         </div>
         <div class="puntos"><article class="punto">
+              <h3>Listado de entregas</h3>
+              <p>La cabecera resume las entregas, cuántas tienen rúbrica, cuántas tienen RA/CE y cuántas están bloqueadas. Cada fila indica el tipo, la evaluación, la unidad, la fecha límite y los registros de notas. Pulsa el título para abrir la entrega y los tres puntos para el resto de acciones.</p>
+            </article><article class="punto">
               <h3>Asociaciones obligatorias</h3>
               <p>Cada entrega debe tener unidad, evaluación, categoría y al menos un RA/CE. Estas asociaciones permiten calcular la nota del trimestre y la nota por RA.</p>
             </article><article class="punto">
               <h3>Ficha de la entrega</h3>
               <p>La ficha contiene Enunciado, Descripción del problema y Restricciones. Es la primera pestaña al abrir la entrega y se puede copiar para Aules, descargar o imprimir.</p>
             </article><article class="punto">
-              <h3>Rúbrica y evidencias</h3>
-              <p>Puedes añadir una rúbrica en texto y/o archivo y clasificar las evidencias por tipo. Las evidencias acompañan a la entrega en las exportaciones.</p>
+              <h3>Rúbrica y exportación</h3>
+              <p>La rúbrica puede ir en texto y/o como archivo. La exportación genera un PDF con la tarea completa o un ZIP con la tarea y sus archivos, y se puede lanzar por entrega, por unidad, por evaluación o por curso.</p>
             </article><article class="punto">
               <h3>Notas y bloqueo</h3>
               <p>La pestaña Notas permite poner nota decimal y anotaciones por alumno. Una entrega bloqueada no admite cambios hasta que la desbloquees desde la propia entrega o desde Calificaciones.</p>
@@ -705,7 +753,7 @@
       </section>
       <section class="seccion" id="alumnado">
         <div class="seccion__cabecera">
-          <span class="seccion__numero">11</span>
+          <span class="seccion__numero">12</span>
           <div>
             <h2>Alumnado</h2>
             <p class="seccion__resumen">Gestiona matrículas, datos del alumnado y la ficha individual de cada alumno.</p>
@@ -716,7 +764,7 @@
           <span class="captura__pie">Captura real de Alumnado · clic para ampliar</span>
         </a>
         <div class="seccion__texto">
-          <p>La sección de alumnado permite dar de alta manualmente o importar desde JSON/CSV. La importación evita duplicados por DNI, correo o nombre y apellidos. Puedes editar los datos, desactivar una matrícula o desmatricular sin borrar el historial del alumno.</p><p>La ficha individual reúne sus notas, RA, entregas y evolución. La formación en empresa y el control de faltas se gestionan desde la sección Tutoría de los grupos en los que eres tutor/a.</p>
+          <p>La sección de alumnado permite dar de alta manualmente o importar desde JSON/CSV. La importación evita duplicados por DNI, correo o nombre y apellidos. El buscador y el filtro están dentro de la propia tarjeta del listado, junto al resumen de activos e inactivos. Puedes editar los datos en una ventana modal, desactivar una matrícula o desmatricular sin borrar el historial del alumno.</p><p>Al pulsar Ver ficha del alumno se abre su detalle de calificaciones sin salir de Alumnado: nota final, evaluaciones, unidades, entregas y RA, con el mismo panel que en Calificaciones. Editar alumno abre una ventana modal, sin desplazar el listado. La formación en empresa y el control de faltas se gestionan desde la sección Tutoría de los grupos en los que eres tutor/a.</p>
         </div>
         <div class="puntos"><article class="punto">
               <h3>Altas e importación</h3>
@@ -726,7 +774,10 @@
               <p>Desactivar un alumno conserva su historial; desmatricularlo lo quita del grupo sin borrar sus datos globales. Puedes reactivarlo cuando vuelva a estar activo.</p>
             </article><article class="punto">
               <h3>Ficha del alumno</h3>
-              <p>La ficha reúne sus datos, notas, RA, entregas y evolución. Es el punto de partida para revisar su situación completa antes de una evaluación.</p>
+              <p>Ver ficha del alumno abre un panel lateral con su nota final, evaluaciones, unidades, entregas y RA, sin cambiar de sección. Es el punto de partida para revisar su situación completa antes de una evaluación.</p>
+            </article><article class="punto">
+              <h3>Editar y dar de alta</h3>
+              <p>Editar alumno y Nuevo alumno abren una ventana modal con nombre, apellidos, correo y estado. Al guardar, el listado se actualiza sin salir de la página.</p>
             </article><article class="punto">
               <h3>Tutoría</h3>
               <p>La formación en empresa y el control de faltas viven en la sección Tutoría, disponible solo para los grupos marcados como tutoría.</p>
@@ -734,7 +785,7 @@
       </section>
       <section class="seccion" id="tutoria">
         <div class="seccion__cabecera">
-          <span class="seccion__numero">12</span>
+          <span class="seccion__numero">13</span>
           <div>
             <h2>Tutoría</h2>
             <p class="seccion__resumen">Reúne el control de faltas y la formación en empresa de los grupos en los que ejerces la tutoría.</p>
@@ -772,7 +823,7 @@
       </section>
       <section class="seccion" id="faltas">
         <div class="seccion__cabecera">
-          <span class="seccion__numero">13</span>
+          <span class="seccion__numero">14</span>
           <div>
             <h2>Control de faltas</h2>
             <p class="seccion__resumen">Importa los PDFs de ITACA, configura los módulos y consulta el porcentaje de faltas por alumno.</p>
@@ -807,7 +858,7 @@
       </section>
       <section class="seccion" id="informes">
         <div class="seccion__cabecera">
-          <span class="seccion__numero">14</span>
+          <span class="seccion__numero">15</span>
           <div>
             <h2>Informes</h2>
             <p class="seccion__resumen">Genera informes de grupo o de un alumno, con notas, RA, gráficas y formación.</p>
@@ -818,14 +869,14 @@
           <span class="captura__pie">Captura real de Informes · clic para ampliar</span>
         </a>
         <div class="seccion__texto">
-          <p>Informes permite preparar documentación de consulta o entrega. Puedes elegir un resumen, un informe de calificaciones o un informe de RA superados, y limitarlo a todo el grupo o a un alumno concreto.</p><p>El informe incluye gráficas, RA/CE, formación en empresa y datos de alumnado. La vista previa respeta el formato A4. Las descargas HTML y CSV están agrupadas en Acciones; Imprimir/PDF es la acción principal y permite guardar el informe como PDF.</p>
+          <p>Informes permite preparar documentación de consulta o entrega. Elige primero el tipo de informe —Resumen, Calificaciones o RA superados— en la fila superior. Debajo, el selector de alumnado permite generar el informe de todo el grupo o de un alumno concreto, y en esa misma línea están Acciones e Imprimir / PDF.</p><p>El informe incluye gráficas, RA/CE, formación en empresa y datos de alumnado. La vista previa respeta el formato A4. Las descargas HTML y CSV están agrupadas en Acciones; Imprimir/PDF es la acción principal y permite guardar el informe como PDF.</p>
         </div>
         <div class="puntos"><article class="punto">
               <h3>Tipo de informe</h3>
               <p>Puedes elegir Resumen, Calificaciones o RA superados. Cada tipo cambia las secciones y las gráficas que se incluyen en la vista previa.</p>
             </article><article class="punto">
               <h3>Ámbito del informe</h3>
-              <p>El selector de alumnado permite generar el informe de todo el grupo o centrarte en un alumno concreto. El número de alumnos se muestra junto al selector.</p>
+              <p>El selector de alumnado está en su propia línea, debajo del tipo de informe, y muestra el número de alumnos del grupo. Permite generar el informe de todo el grupo o centrarte en un alumno concreto.</p>
             </article><article class="punto">
               <h3>Contenido</h3>
               <p>El informe puede incluir notas, RA/CE, formación en empresa, datos de alumnado y gráficas. Antes de exportar, elige qué secciones quieres incluir.</p>
@@ -839,7 +890,7 @@
       </section>
       <section class="seccion" id="grupos">
         <div class="seccion__cabecera">
-          <span class="seccion__numero">15</span>
+          <span class="seccion__numero">16</span>
           <div>
             <h2>Grupos y cursos</h2>
             <p class="seccion__resumen">Crea los grupos de clase, cambia de curso académico y consulta el alumnado y los criterios de cada grupo.</p>
@@ -874,7 +925,7 @@
       </section>
       <section class="seccion" id="plantillas">
         <div class="seccion__cabecera">
-          <span class="seccion__numero">16</span>
+          <span class="seccion__numero">17</span>
           <div>
             <h2>Plantillas de criterios</h2>
             <p class="seccion__resumen">Reutiliza criterios de calificación entre grupos del mismo módulo y modalidad.</p>
@@ -903,7 +954,7 @@
       </section>
       <section class="seccion" id="backups">
         <div class="seccion__cabecera">
-          <span class="seccion__numero">17</span>
+          <span class="seccion__numero">18</span>
           <div>
             <h2>Copias de seguridad</h2>
             <p class="seccion__resumen">Guarda cada grupo en un JSON local y restaura solo el grupo que necesites.</p>
@@ -935,7 +986,7 @@
       </section>
       <section class="seccion" id="normativa">
         <div class="seccion__cabecera">
-          <span class="seccion__numero">18</span>
+          <span class="seccion__numero">19</span>
           <div>
             <h2>Normativa FP</h2>
             <p class="seccion__resumen">Consulta la normativa y actualiza el contenido desde la barra lateral.</p>
@@ -964,7 +1015,7 @@
       </section>
       <section class="seccion" id="global">
         <div class="seccion__cabecera">
-          <span class="seccion__numero">19</span>
+          <span class="seccion__numero">20</span>
           <div>
             <h2>Opciones globales</h2>
             <p class="seccion__resumen">El menú inferior de la barra lateral reúne las herramientas que no pertenecen a un único grupo.</p>
@@ -1010,7 +1061,7 @@
 
     <footer class="pie">
       <div class="pie__interior">
-        <span>Aula Nova · Guía de uso · v1.1.12</span>
+        <span>Aula Nova · Guía de uso · v1.2.0</span>
         <span>Manuel Sánchez Gomis · me.sanchezgomis@edu.gva.es</span>
       </div>
     </footer>
