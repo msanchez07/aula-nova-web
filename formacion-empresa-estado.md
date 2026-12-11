@@ -128,9 +128,9 @@ npm run dev:web:itaca
 
 Scripts y archivos:
 
-- `scripts/conselleria/servidor-web.mjs`: helper HTTP + Playwright.
-- `scripts/conselleria/navegador.mjs`: flujo de escritorio/CLI.
-- `scripts/conselleria/automatizacion.mjs`: automatización de ejemplo.
+- `scripts/playwright/servidor-web.mjs`: helper HTTP + Playwright.
+- `scripts/playwright/navegador.mjs`: flujo de escritorio/CLI.
+- `scripts/playwright/automatizacion.mjs`: automatización de ejemplo.
 - `src/main/conselleria/servicio.ts`: sesión de ITACA en Electron.
 - `src/main/conselleria/importar.ts`: extracción y paginación en Electron.
 - `src/shared/itaca-empresas.ts`: mapeo de cabeceras/filas a nombre + CIF.
